@@ -5,7 +5,7 @@
 #include <stdexcept>
 using namespace std;
 
-// Seat Class
+
 class Seat
 {
 public:
@@ -29,7 +29,6 @@ public:
     }
 };
 
-// Screen Class
 class Screen
 {
 public:
@@ -119,7 +118,7 @@ public:
     }
 };
 
-// Show Class
+
 class Show
 {
 public:
@@ -140,7 +139,7 @@ public:
     }
 };
 
-// Save all seat status in file
+
 void saveSeats(Show shows[], int total)
 {
     ofstream file("seats.txt");
@@ -159,7 +158,7 @@ void saveSeats(Show shows[], int total)
     file.close();
 }
 
-// Load seat status from file
+
 void loadSeats(Show shows[], int total)
 {
     ifstream file("seats.txt");
@@ -190,7 +189,6 @@ void loadSeats(Show shows[], int total)
     file.close();
 }
 
-// Booking Class
 class Booking
 {
 public:
@@ -301,7 +299,7 @@ public:
 
 int Booking::bookingCounter = 0;
 
-// Main Function
+
 int main()
 {
     Show shows[3] = {
@@ -310,10 +308,10 @@ int main()
         Show("Spider-Man", "6:00 PM")
     };
 
-    // Load previous seat records
+   
     loadSeats(shows, 3);
 
-    // Load previous booking ID
+    
     ifstream counterFile("counter.txt");
 
     if (counterFile)
